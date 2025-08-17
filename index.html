@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>ReadZone.in — Smart Library & Study Space Management</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" href="img/favicon.png">
+
+<meta name="description" content="ReadZone.in helps libraries and study centers manage seats, shifts, attendance, and payments with ease.">
+</head>
+<body class="bg-slate-50 text-slate-800" style="font-family: 'Poppins', sans-serif;">
+<!-- Navbar -->
+<header class="bg-blue-900 text-white sticky top-0 z-50 shadow-lg">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex justify-between items-center py-4">
+      <a href="index.html" class="flex items-center space-x-2">
+        <div class="w-9 h-9 rounded-2xl bg-yellow-400 flex items-center justify-center font-bold text-blue-900">RZ</div>
+        <span class="text-xl font-bold tracking-wide">ReadZone<span class="text-yellow-400">.in</span></span>
+      </a>
+      <nav class="hidden md:flex items-center space-x-6 font-medium">
+        <a href="index.html" class="hover:text-yellow-400 transition">Home</a>
+        <a href="features.html" class="hover:text-yellow-400 transition">Features</a>
+        <a href="pricing.html" class="hover:text-yellow-400 transition">Pricing</a>
+        <a href="about.html" class="hover:text-yellow-400 transition">About</a>
+        <a href="contact.html" class="px-4 py-2 bg-yellow-400 text-blue-900 rounded-xl font-semibold hover:brightness-105 transition shadow">Contact</a>
+      </nav>
+      <button id="menuBtn" class="md:hidden p-2 rounded-lg bg-blue-800 focus:outline-none">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+    </div>
+  </div>
+  <div id="mobileMenu" class="md:hidden hidden px-4 pb-4 space-y-2">
+    <a href="index.html" class="block py-2 hover:text-yellow-400">Home</a>
+    <a href="features.html" class="block py-2 hover:text-yellow-400">Features</a>
+    <a href="pricing.html" class="block py-2 hover:text-yellow-400">Pricing</a>
+    <a href="about.html" class="block py-2 hover:text-yellow-400">About</a>
+    <a href="contact.html" class="block py-2 text-blue-900 bg-yellow-400 rounded-lg px-3 py-2 font-semibold">Contact</a>
+  </div>
+</header>
+
+<!-- Hero -->
+<section class="relative overflow-hidden">
+  <div class="absolute inset-0 -z-10 bg-gradient-to-br from-blue-900 via-blue-800 to-blue-600"></div>
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 text-white">
+    <div class="grid lg:grid-cols-2 gap-10 items-center">
+      <div>
+        <h1 class="text-4xl md:text-5xl font-extrabold leading-tight">Manage <span class="text-yellow-400">Seats</span>, <span class="text-yellow-400">Shifts</span> & <span class="text-yellow-400">Students</span> — all in one zone.</h1>
+        <p class="mt-4 text-blue-100 text-lg">From seat booking to attendance, from payments to reports — ReadZone brings everything together for libraries & study centers.</p>
+        <div class="mt-6 flex flex-wrap gap-3">
+          <a href="pricing.html" class="px-6 py-3 rounded-2xl bg-yellow-400 text-blue-900 font-semibold shadow hover:brightness-105">Start Free Trial</a>
+          <a href="features.html" class="px-6 py-3 rounded-2xl border border-blue-300 hover:bg-white hover:text-blue-900 transition">Explore Features</a>
+        </div>
+        <div class="mt-6 flex items-center space-x-4 text-sm text-blue-100">
+          <div class="flex items-center space-x-2"><span class="w-2 h-2 bg-green-400 rounded-full"></span><span>No credit card required</span></div>
+          <div class="flex items-center space-x-2"><span class="w-2 h-2 bg-yellow-400 rounded-full"></span><span>Setup in minutes</span></div>
+        </div>
+      </div>
+      <div class="reveal">
+        <div class="bg-white/10 backdrop-blur rounded-3xl p-6 shadow-2xl">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?q=80&w=1200&auto=format&fit=crop" alt="dashboard" class="rounded-2xl shadow-lg">
+          <div class="mt-4 grid grid-cols-3 gap-3 text-center">
+            <div class="bg-white/20 rounded-xl p-3"><div class="text-2xl font-bold">120+</div><div class="text-xs">Seats Managed</div></div>
+            <div class="bg-white/20 rounded-xl p-3"><div class="text-2xl font-bold">8</div><div class="text-xs">Shifts / day</div></div>
+            <div class="bg-white/20 rounded-xl p-3"><div class="text-2xl font-bold">99.9%</div><div class="text-xs">Uptime</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Logos -->
+<section class="py-10">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <p class="text-center text-slate-500 text-sm mb-4">Trusted by study centers & libraries</p>
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-6 opacity-70">
+      <div class="bg-white rounded-xl p-4 shadow text-center">Alpha Library</div>
+      <div class="bg-white rounded-xl p-4 shadow text-center">Focus Hub</div>
+      <div class="bg-white rounded-xl p-4 shadow text-center">Bright Study</div>
+      <div class="bg-white rounded-xl p-4 shadow text-center">Scholars Desk</div>
+    </div>
+  </div>
+</section>
+
+<!-- Feature Preview -->
+<section class="py-12 bg-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <h2 class="text-3xl font-bold text-center mb-8">Everything you need to run your <span class="text-blue-900">study space</span></h2>
+    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+      <div class="card reveal">
+        <h3 class="text-lg font-semibold">Smart Seat Booking</h3>
+        <p class="text-sm text-slate-600">Reserve & manage seats in real-time with utilization insights.</p>
+      </div>
+      <div class="card reveal">
+        <h3 class="text-lg font-semibold">Shift & Time Management</h3>
+        <p class="text-sm text-slate-600">Create custom shifts, auto-allocate seats, prevent overlaps.</p>
+      </div>
+      <div class="card reveal">
+        <h3 class="text-lg font-semibold">Attendance & ID</h3>
+        <p class="text-sm text-slate-600">QR-based check-in/out, student IDs, alerts & reminders.</p>
+      </div>
+      <div class="card reveal">
+        <h3 class="text-lg font-semibold">Billing & Reports</h3>
+        <p class="text-sm text-slate-600">Razorpay integration, GST-ready invoices, P&L reports.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Testimonials -->
+<section class="py-16 bg-slate-50">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <h2 class="text-3xl font-bold text-center mb-10">Happy operators, focused students</h2>
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="testimonial">
+        <p>“Setup was 1 day. Now we manage 150 seats with ease.”</p>
+        <div class="author">— Rahul, Library Owner</div>
+      </div>
+      <div class="testimonial">
+        <p>“Shift conflicts are gone. Attendance is automated.”</p>
+        <div class="author">— Priya, Center Manager</div>
+      </div>
+      <div class="testimonial">
+        <p>“I can book my seat and see my study hours — love it.”</p>
+        <div class="author">— Aarav, Student</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="py-16 bg-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+    <h2 class="text-3xl font-bold">Ready to transform your library?</h2>
+    <p class="text-slate-600 mt-2">Start your free trial — no credit card required.</p>
+    <a href="pricing.html" class="inline-block mt-5 px-6 py-3 rounded-2xl bg-blue-900 text-white font-semibold hover:brightness-110">Get Started</a>
+  </div>
+</section>
+<!-- Footer -->
+<footer class="bg-blue-950 text-white mt-16">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 grid md:grid-cols-4 gap-8">
+    <div>
+      <div class="flex items-center space-x-2 mb-3">
+        <div class="w-9 h-9 rounded-2xl bg-yellow-400 flex items-center justify-center font-bold text-blue-900">RZ</div>
+        <span class="text-xl font-bold tracking-wide">ReadZone<span class="text-yellow-400">.in</span></span>
+      </div>
+      <p class="text-sm text-blue-200">Smart Library & Study Space Management — seats, shifts, attendance, and payments in one place.</p>
+    </div>
+    <div>
+      <h4 class="font-semibold mb-3">Product</h4>
+      <ul class="space-y-2 text-blue-200 text-sm">
+        <li><a href="features.html" class="hover:text-yellow-400">Features</a></li>
+        <li><a href="pricing.html" class="hover:text-yellow-400">Pricing</a></li>
+        <li><a href="#" class="hover:text-yellow-400">Changelog</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 class="font-semibold mb-3">Company</h4>
+      <ul class="space-y-2 text-blue-200 text-sm">
+        <li><a href="about.html" class="hover:text-yellow-400">About</a></li>
+        <li><a href="contact.html" class="hover:text-yellow-400">Contact</a></li>
+        <li><a href="#" class="hover:text-yellow-400">Careers</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 class="font-semibold mb-3">Get the App</h4>
+      <div class="flex space-x-3">
+        <a class="bg-white text-blue-900 px-3 py-2 rounded-lg text-sm font-semibold">Android (Soon)</a>
+        <a class="bg-white text-blue-900 px-3 py-2 rounded-lg text-sm font-semibold">iOS (Soon)</a>
+      </div>
+    </div>
+  </div>
+  <div class="border-t border-blue-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex flex-col sm:flex-row justify-between text-sm text-blue-300">
+      <span>© 2025 ReadZone.in — All rights reserved.</span>
+      <a href="#" class="hover:text-yellow-400">Terms · Privacy</a>
+    </div>
+  </div>
+</footer>
+
+<!-- WhatsApp Floating Button -->
+<a href="https://wa.me/919999999999?text=Hi%20ReadZone%2C%20I%20want%20a%20demo" class="fixed bottom-5 right-5 bg-green-500 text-white rounded-full p-4 shadow-lg hover:scale-105 transition" aria-label="WhatsApp Chat">
+  <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" viewBox="0 0 24 24" fill="currentColor"><path d="M20.52 3.48A11.94 11.94 0 0012.01 0C5.38 0 .02 5.37.02 12c0 2.12.55 4.18 1.6 6.01L0 24l6.14-1.6A11.97 11.97 0 0012 24c6.63 0 12-5.37 12-12 0-3.19-1.24-6.19-3.48-8.52zM12 21.8c-1.92 0-3.79-.52-5.43-1.52l-.39-.23-3.64.95.97-3.55-.26-.41A9.79 9.79 0 012.2 12C2.2 6.5 6.5 2.2 12 2.2S21.8 6.5 21.8 12 17.5 21.8 12 21.8zm5.55-6.77c-.3-.15-1.78-.88-2.06-.98-.28-.1-.49-.15-.7.15-.2.3-.8.98-.98 1.18-.18.2-.36.22-.66.07-.3-.15-1.25-.46-2.38-1.47-.88-.79-1.47-1.77-1.64-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.36.44-.54.15-.18.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.7-1.7-.96-2.33-.25-.6-.5-.52-.7-.53-.18-.01-.4-.02-.61-.02-.23 0-.6.08-.91.37-.3.3-1.17 1.14-1.17 2.77 0 1.62 1.2 3.2 1.36 3.42.17.22 2.36 3.6 5.7 5.04.8.35 1.42.56 1.9.72.8.25 1.53.22 2.1.13.64-.1 1.98-.81 2.26-1.6.28-.8.28-1.48.2-1.62-.08-.14-.28-.22-.58-.36z"/></svg>
+</a>
+
+<script src="js/main.js"></script>
+
+</body>
+</html>

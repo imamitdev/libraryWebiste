@@ -1,0 +1,62 @@
+:root{
+  --brand:#1E3A8A;
+  --accent:#FACC15;
+}
+.card{
+  background:#fff;
+  border:1px solid rgba(15,23,42,0.08);
+  border-radius:1rem;
+  padding:1rem;
+  box-shadow:0 10px 30px rgba(2,6,23,0.05);
+}
+.price-card{
+  background:#fff;
+  border:1px solid rgba(15,23,42,0.08);
+  border-radius:1.25rem;
+  padding:1.25rem;
+  box-shadow:0 10px 30px rgba(2,6,23,0.06);
+  transition:transform .2s ease, box-shadow .2s ease;
+}
+.price-card:hover{ transform: translateY(-4px); box-shadow:0 14px 36px rgba(2,6,23,0.08);}
+.price-card h3{ font-weight:700; font-size:1.25rem;}
+.price-card .price{ font-size:2rem; font-weight:800; margin:.5rem 0;}
+.price-card .price span{ font-size:.9rem; color:#64748b; font-weight:600;}
+.price-card ul{ margin:.5rem 0 1rem 1rem; list-style: disc; color:#475569; }
+.price-card.highlight{ border:2px solid var(--brand); position:relative;}
+.price-card .btn-primary{
+  display:inline-block; background:var(--brand); color:#fff; padding:.7rem 1rem; border-radius:1rem; font-weight:700;
+}
+.feature-block{
+  background:#fff;
+  border:1px solid rgba(15,23,42,0.08);
+  border-radius:1rem;
+  padding:1rem;
+  box-shadow:0 10px 30px rgba(2,6,23,0.05);
+}
+.feature-title{ font-weight:700; font-size:1.1rem; margin-bottom:.4rem;}
+.feature-list li{ margin-left:1rem; list-style:disc; color:#475569;}
+.label{ display:block; font-size:.85rem; color:#334155; margin-bottom:.25rem; }
+.input{ width:100%; border:1px solid #cbd5e1; border-radius:.75rem; padding:.7rem .9rem; outline:none; }
+.input:focus{ border-color: var(--brand); box-shadow: 0 0 0 3px rgba(30,58,138,.15); }
+.testimonial{
+  background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%);
+  border:1px solid rgba(15,23,42,0.08);
+  border-radius:1rem;
+  padding:1rem;
+  box-shadow:0 10px 30px rgba(2,6,23,0.05);
+}
+.testimonial p{ color:#1f2937;}
+.testimonial .author{ margin-top:.5rem; color:#475569; font-size:.9rem;}
+.stat{
+  background:#fff;
+  border:1px solid rgba(15,23,42,0.08);
+  border-radius:1rem;
+  padding:1.2rem;
+  text-align:center;
+  box-shadow:0 10px 30px rgba(2,6,23,0.05);
+}
+.stat-number{ font-size:2rem; font-weight:800; color:var(--brand);}
+.stat-label{ color:#475569; font-weight:600;}
+/* Reveal animation */
+.reveal{ opacity:0; transform: translateY(14px); transition: all .6s ease;}
+.reveal.visible{ opacity:1; transform:none;}
